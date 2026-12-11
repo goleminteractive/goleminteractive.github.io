@@ -1,0 +1,20 @@
+/* Colores de design/arte/estilo.md (v1.9, «Joyero»): FONDO, TEXTO, TEXTO_SUAVE. */
+:root { --fondo: #0E1A47; --texto: #FFFFFF; --suave: #B8C6E8; --borde: #34478A; --enlace: #FFC94D; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto);
+       font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+nav { padding: 14px 20px; border-bottom: 1px solid var(--borde); color: var(--suave); }
+main { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+a { color: var(--enlace); }
+h1 { font-size: 1.8em; line-height: 1.2; }
+h2 { margin-top: 2em; font-size: 1.3em; }
+h3 { margin-top: 1.6em; font-size: 1.1em; }
+code { font-size: .9em; color: var(--suave); }
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95em; }
+th, td { border: 1px solid var(--borde); padding: 8px 10px; text-align: left; vertical-align: top; }
+.portada { text-align: center; padding-top: 48px; }
+.portada img { width: 128px; height: 128px; border-radius: 24px; }
+.portada p { color: var(--suave); }
+.portada ul { list-style: none; padding: 0; }
+.portada li { margin: 8px 0; }
